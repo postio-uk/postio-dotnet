@@ -35,7 +35,7 @@ postio-dotnet/
 │   ├── Postio.Sdk.Tests.csproj
 │   ├── PostioClientTests.cs   offline (MockHttp)
 │   └── LiveTests.cs           Trait("Category", "Live"); skipped if no key
-├── README.md / CLAUDE.md / LICENSE / CHANGELOG.md
+├── README.md / AGENTS.md / LICENSE / CHANGELOG.md
 └── .github/workflows/
     ├── ci.yml                 build + offline tests on push
     └── release.yml            tag-driven, OIDC trusted publishing on NuGet
